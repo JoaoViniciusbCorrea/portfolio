@@ -187,8 +187,9 @@ body main #professional {
 #images div {
     display: inline-block;
     min-width: 420px;
+    max-width: 450px;
 
-    min-height: 700px;
+    aspect-ratio: 3 / 5;
 }
 
 #images div img {
