@@ -45,16 +45,45 @@
     #services .card p {
         margin: 2px auto;
     }
-}
 
-/*
-@media screen and (min-width: 470px) and (max-width: 770px) {
-    body main {
-        background-color: red;
+    #services #vehicle img {
+        object-fit: cover;
+        object-position: 80%;
     }
 
-    #professional-image {
-        width: 300px;
+    #images {
+        display: block;
+        padding: 10px 0px;
+        width: 90vw;
+
         margin: auto;
     }
-}*/
+
+    #images div {
+        min-width: 100px;
+        min-height: 0px;
+
+        max-width: 100%;
+        margin: 10px 0px;
+    }
+}
+
+
+@media screen and (min-width: 750px) and (max-width: 900px) {
+
+    #services .card img {
+        border-radius: 3%;
+    }
+
+    #images {
+        padding: 10px 0px;
+    }
+
+    #images div {
+        min-width: 100px;
+        min-height: 0px;
+
+        max-width: 47%;
+        margin: 10px 0px;
+    }
+}
