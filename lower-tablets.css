@@ -1,0 +1,60 @@
+@media screen and (max-width: 750px) {
+    body main #professional {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "text_title"
+            "image"
+            "text"
+            "button";
+
+        max-height: none;
+        justify-items: center;
+        text-align: center;
+        margin: auto;
+
+        max-height: 850px;
+    }
+
+    #professional h2,
+    #professional p,
+    #professional div {
+        margin: auto;
+        text-align: center;
+        padding: 0px;
+    }
+
+    .button-work-with-me {
+        justify-self: center;
+    }
+
+    #services {
+        display: block;
+    }
+
+    #services .card {
+        margin: 50px auto;
+
+        border-radius: 5%;
+        width: 80%;
+    }
+
+    #services .card img {
+        border-radius: 5%;
+    }
+
+    #services .card p {
+        margin: 2px auto;
+    }
+}
+
+/*
+@media screen and (min-width: 470px) and (max-width: 770px) {
+    body main {
+        background-color: red;
+    }
+
+    #professional-image {
+        width: 300px;
+        margin: auto;
+    }
+}*/
